@@ -86,6 +86,6 @@ Find a file you edited recently without using its exact name.
 - Verify paths and back up important work before destructive changes.
 
 ## References
-- [Microsoft Support: File Explorer in Windows](https://support.microsoft.com/windows/file-explorer-in-windows)
-- [Microsoft Support: Find your files in Windows](https://support.microsoft.com/windows/find-your-files-in-windows)
+- [Microsoft Support: File Explorer in Windows](https://support.microsoft.com/en-us/windows/experience/fileexplorer/file-explorer-in-windows)
+- [Microsoft Support: Find your files in Windows](https://support.microsoft.com/en-gb/windows/experience/storage-filemanagement/find-your-files-and-apps-in-windows)
 - [Microsoft Learn: Get-ChildItem](https://learn.microsoft.com/powershell/module/microsoft.powershell.management/get-childitem)
