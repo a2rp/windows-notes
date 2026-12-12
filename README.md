@@ -2,7 +2,7 @@
 
 A detailed beginner-friendly course for learning Windows desktop use, system administration, security, troubleshooting, and development workflows. The main path focuses on Windows 11 client editions; Windows Server administration is outside this course. UI steps and feature availability can vary by Windows release and edition, so each version-sensitive topic points to current Microsoft documentation.
 
-> **Progress:** 5 of 30 chapters completed. Completed chapters include explanations, practical examples, exercises, challenge solutions, and references.
+> **Progress:** 6 of 30 chapters completed. Completed chapters include explanations, practical examples, exercises, challenge solutions, and references.
 
 ## Who this is for
 
@@ -36,7 +36,7 @@ The course focuses on Windows 11 client editions. Windows 10 material is labeled
 | [Settings, Display, Sound, and Accessibility](./chapters/003-settings-display-sound-and-accessibility.md) | Settings, Display, Sound, and Accessibility | Complete |
 | [File Explorer, Files, Folders, Paths, and Search](./chapters/004-file-explorer-files-folders-and-search.md) | File Explorer, Files, Folders, Paths, and Search | Complete |
 | [Drives, Storage, and File Systems](./chapters/005-drives-storage-and-file-systems.md) | Drives, Storage, and File Systems | Complete |
-| [installing and managing applications](./chapters/006-installing-and-managing-applications.md) | installing and managing applications | Planned |
+| [Installing and Managing Applications](./chapters/006-installing-and-managing-applications.md) | Installing and Managing Applications | Complete |
 | [user accounts and profiles](./chapters/007-user-accounts-and-profiles.md) | user accounts and profiles | Planned |
 | [permissions administrator and uac](./chapters/008-permissions-administrator-and-uac.md) | permissions administrator and uac | Planned |
 | [windows update drivers and device manager](./chapters/009-windows-update-drivers-and-device-manager.md) | windows update drivers and device manager | Planned |
