@@ -82,6 +82,6 @@ Before approving a legitimate installer, write down its publisher, why administr
 - Use inspection commands before changing permissions.
 
 ## References
-- [Microsoft Support: User Account Control](https://support.microsoft.com/windows/user-account-control-settings)
+- [Microsoft Support: User Account Control](https://support.microsoft.com/en-us/windows/security/user-account-control-settings)
 - [Microsoft Learn: Get-Acl](https://learn.microsoft.com/powershell/module/microsoft.powershell.security/get-acl)
 - [Microsoft Learn: Access Control](https://learn.microsoft.com/windows/security/identity-protection/access-control/access-control)
