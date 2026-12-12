@@ -2,7 +2,7 @@
 
 A detailed beginner-friendly course for learning Windows desktop use, system administration, security, troubleshooting, and development workflows. The main path focuses on Windows 11 client editions; Windows Server administration is outside this course. UI steps and feature availability can vary by Windows release and edition, so each version-sensitive topic points to current Microsoft documentation.
 
-> **Progress:** 15 of 30 chapters completed. Completed chapters include explanations, practical examples, exercises, challenge solutions, and references.
+> **Progress:** 16 of 30 chapters completed. Completed chapters include explanations, practical examples, exercises, challenge solutions, and references.
 
 ## Who this is for
 
@@ -46,7 +46,7 @@ The course focuses on Windows 11 client editions. Windows 10 material is labeled
 | [Printers, Bluetooth, USB, and File Sharing](./chapters/013-printers-bluetooth-usb-and-file-sharing.md) | Printers, Bluetooth, USB, and File Sharing | Complete |
 | [Backup, OneDrive, and File History](./chapters/014-backup-onedrive-and-file-history.md) | Backup, OneDrive, and File History | Complete |
 | [Recovery, Safe Mode, Reset, and Reinstall](./chapters/015-recovery-safe-mode-reset-and-reinstall.md) | Recovery, Safe Mode, Reset, and Reinstall | Complete |
-| [task manager startup and performance](./chapters/016-task-manager-startup-and-performance.md) | task manager startup and performance | Planned |
+| [Task Manager, Startup Apps, and Performance](./chapters/016-task-manager-startup-and-performance.md) | Task Manager, Startup Apps, and Performance | Complete |
 | [event viewer reliability monitor and diagnostics](./chapters/017-event-viewer-reliability-monitor-and-diagnostics.md) | event viewer reliability monitor and diagnostics | Planned |
 | [windows terminal command prompt and powershell](./chapters/018-windows-terminal-command-prompt-and-powershell.md) | windows terminal command prompt and powershell | Planned |
 | [powershell basics and pipelines](./chapters/019-powershell-basics-and-pipelines.md) | powershell basics and pipelines | Planned |
