@@ -2,7 +2,7 @@
 
 A detailed beginner-friendly course for learning Windows desktop use, system administration, security, troubleshooting, and development workflows. The main path focuses on Windows 11 client editions; Windows Server administration is outside this course. UI steps and feature availability can vary by Windows release and edition, so each version-sensitive topic points to current Microsoft documentation.
 
-> **Progress:** 23 of 30 chapters completed. Completed chapters include explanations, practical examples, exercises, challenge solutions, and references.
+> **Progress:** 24 of 30 chapters completed. Completed chapters include explanations, practical examples, exercises, challenge solutions, and references.
 
 ## Who this is for
 
@@ -54,7 +54,7 @@ The course focuses on Windows 11 client editions. Windows 10 material is labeled
 | [Registry and System Configuration Safely](./chapters/021-registry-and-system-configuration-safely.md) | Registry and System Configuration Safely | Complete |
 | [Services, Users, Groups, and Administration](./chapters/022-services-users-groups-and-administration.md) | Services, Users, Groups, and Administration | Complete |
 | [WSL: Linux Environment and Files](./chapters/023-wsl-linux-environment-and-files.md) | WSL: Linux Environment and Files | Complete |
-| [virtualization hyper v and sandbox](./chapters/024-virtualization-hyper-v-and-sandbox.md) | virtualization hyper v and sandbox | Planned |
+| [Virtualization, Hyper-V, and Windows Sandbox](./chapters/024-virtualization-hyper-v-and-sandbox.md) | Virtualization, Hyper-V, and Windows Sandbox | Complete |
 | [developer environment git vscode and path](./chapters/025-developer-environment-git-vscode-and-path.md) | developer environment git vscode and path | Planned |
 | [remote access quick assist and remote desktop](./chapters/026-remote-access-quick-assist-and-remote-desktop.md) | remote access quick assist and remote desktop | Planned |
 | [accessibility tools and keyboard workflows](./chapters/027-accessibility-tools-and-keyboard-workflows.md) | accessibility tools and keyboard workflows | Planned |
