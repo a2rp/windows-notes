@@ -37,7 +37,7 @@ Do not expose Remote Desktop directly to the public internet. Use organization-a
 1. Write a sentence you will use to refuse an unsolicited remote-support request.
 2. Ask a trusted helper to explain what they want to do before you allow screen sharing or control.
 
-**Sample answers:** 1. “I did not request support, so I will end this call and contact the company using its official number.” 2. “Please explain the steps first; I will approve each permission myself.”
+**Sample answers:** 1. â€œI did not request support, so I will end this call and contact the company using its official number.â€ 2. â€œPlease explain the steps first; I will approve each permission myself.â€
 
 ## Key takeaways
 
@@ -50,4 +50,4 @@ Do not expose Remote Desktop directly to the public internet. Use organization-a
 
 - [Solve PC problems remotely using Quick Assist](https://support.microsoft.com/en-us/windows/apps/solve-pc-problems-remotely-using-quick-assist)
 - [How to use Remote Desktop](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/how-to-use-remote-desktop)
-- [Protect yourself from tech support scams](https://support.microsoft.com/en-us/windows/protect-yourself-from-tech-support-scams-2ebf91bd-f94c-2a8a-e541-e4e2f4d0d8a9)
+- [Protect yourself from tech support scams](https://support.microsoft.com/en-us/support/protect-yourself-from-online-scams-and-attacks)
