@@ -86,6 +86,6 @@ Try captions, magnifier, or a contrast theme. Document its activation path and k
 - Prefer reversible settings changes and record original values before testing.
 
 ## References
-- [Microsoft Support: Accessibility features](https://support.microsoft.com/windows/accessibility-features)
-- [Microsoft Support: Change display resolution and layout](https://support.microsoft.com/windows/change-your-screen-resolution-and-layout-in-windows)
-- [Microsoft Support: Fix sound or audio problems](https://support.microsoft.com/windows/fix-sound-or-audio-problems-in-windows)
+- [Microsoft Support: Accessibility features](https://support.microsoft.com/en-us/accessibility/windows/discover-windows-accessibility-features)
+- [Microsoft Support: Change display resolution and layout](https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-your-screen-resolution-and-layout-in-windows)
+- [Microsoft Support: Fix sound or audio problems](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows)
