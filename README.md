@@ -2,7 +2,7 @@
 
 A detailed beginner-friendly course for learning Windows desktop use, system administration, security, troubleshooting, and development workflows. The main path focuses on Windows 11 client editions; Windows Server administration is outside this course. UI steps and feature availability can vary by Windows release and edition, so each version-sensitive topic points to current Microsoft documentation.
 
-> **Progress:** 21 of 30 chapters completed. Completed chapters include explanations, practical examples, exercises, challenge solutions, and references.
+> **Progress:** 22 of 30 chapters completed. Completed chapters include explanations, practical examples, exercises, challenge solutions, and references.
 
 ## Who this is for
 
@@ -52,7 +52,7 @@ The course focuses on Windows 11 client editions. Windows 10 material is labeled
 | [PowerShell Basics and Pipelines](./chapters/019-powershell-basics-and-pipelines.md) | PowerShell Basics and Pipelines | Complete |
 | [Scripting, Automation, and Scheduled Tasks](./chapters/020-scripting-automation-and-scheduled-tasks.md) | Scripting, Automation, and Scheduled Tasks | Complete |
 | [Registry and System Configuration Safely](./chapters/021-registry-and-system-configuration-safely.md) | Registry and System Configuration Safely | Complete |
-| [services users groups and administration](./chapters/022-services-users-groups-and-administration.md) | services users groups and administration | Planned |
+| [Services, Users, Groups, and Administration](./chapters/022-services-users-groups-and-administration.md) | Services, Users, Groups, and Administration | Complete |
 | [wsl linux environment and files](./chapters/023-wsl-linux-environment-and-files.md) | wsl linux environment and files | Planned |
 | [virtualization hyper v and sandbox](./chapters/024-virtualization-hyper-v-and-sandbox.md) | virtualization hyper v and sandbox | Planned |
 | [developer environment git vscode and path](./chapters/025-developer-environment-git-vscode-and-path.md) | developer environment git vscode and path | Planned |
