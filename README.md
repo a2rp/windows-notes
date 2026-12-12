@@ -2,7 +2,7 @@
 
 A detailed beginner-friendly course for learning Windows desktop use, system administration, security, troubleshooting, and development workflows. The main path focuses on Windows 11 client editions; Windows Server administration is outside this course. UI steps and feature availability can vary by Windows release and edition, so each version-sensitive topic points to current Microsoft documentation.
 
-> **Progress:** 18 of 30 chapters completed. Completed chapters include explanations, practical examples, exercises, challenge solutions, and references.
+> **Progress:** 19 of 30 chapters completed. Completed chapters include explanations, practical examples, exercises, challenge solutions, and references.
 
 ## Who this is for
 
@@ -49,7 +49,7 @@ The course focuses on Windows 11 client editions. Windows 10 material is labeled
 | [Task Manager, Startup Apps, and Performance](./chapters/016-task-manager-startup-and-performance.md) | Task Manager, Startup Apps, and Performance | Complete |
 | [Event Viewer, Reliability Monitor, and Diagnostics](./chapters/017-event-viewer-reliability-monitor-and-diagnostics.md) | Event Viewer, Reliability Monitor, and Diagnostics | Complete |
 | [Windows Terminal, Command Prompt, and PowerShell](./chapters/018-windows-terminal-command-prompt-and-powershell.md) | Windows Terminal, Command Prompt, and PowerShell | Complete |
-| [powershell basics and pipelines](./chapters/019-powershell-basics-and-pipelines.md) | powershell basics and pipelines | Planned |
+| [PowerShell Basics and Pipelines](./chapters/019-powershell-basics-and-pipelines.md) | PowerShell Basics and Pipelines | Complete |
 | [scripting automation and scheduled tasks](./chapters/020-scripting-automation-and-scheduled-tasks.md) | scripting automation and scheduled tasks | Planned |
 | [registry and system configuration safely](./chapters/021-registry-and-system-configuration-safely.md) | registry and system configuration safely | Planned |
 | [services users groups and administration](./chapters/022-services-users-groups-and-administration.md) | services users groups and administration | Planned |
