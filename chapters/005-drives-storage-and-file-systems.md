@@ -86,6 +86,6 @@ A USB drive will store files larger than 4 GB and must be read by current Window
 - Never delete system folders manually to free space.
 
 ## References
-- [Microsoft Support: Free up drive space in Windows](https://support.microsoft.com/windows/free-up-drive-space-in-windows)
+- [Microsoft Support: Free up drive space in Windows](https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/free-up-drive-space-in-windows)
 - [Microsoft Learn: Get-Volume](https://learn.microsoft.com/powershell/module/storage/get-volume)
 - [Microsoft Learn: File systems](https://learn.microsoft.com/windows/win32/fileio/file-systems)
