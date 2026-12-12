@@ -2,7 +2,7 @@
 
 A detailed beginner-friendly course for learning Windows desktop use, system administration, security, troubleshooting, and development workflows. The main path focuses on Windows 11 client editions; Windows Server administration is outside this course. UI steps and feature availability can vary by Windows release and edition, so each version-sensitive topic points to current Microsoft documentation.
 
-> **Progress:** 10 of 30 chapters completed. Completed chapters include explanations, practical examples, exercises, challenge solutions, and references.
+> **Progress:** 11 of 30 chapters completed. Completed chapters include explanations, practical examples, exercises, challenge solutions, and references.
 
 ## Who this is for
 
@@ -41,7 +41,7 @@ The course focuses on Windows 11 client editions. Windows 10 material is labeled
 | [Permissions, Administrator Accounts, and UAC](./chapters/008-permissions-administrator-and-uac.md) | Permissions, Administrator Accounts, and UAC | Complete |
 | [Windows Update, Drivers, and Device Manager](./chapters/009-windows-update-drivers-and-device-manager.md) | Windows Update, Drivers, and Device Manager | Complete |
 | [Windows Security: Defender, Firewall, SmartScreen, and BitLocker](./chapters/010-windows-security-defender-firewall-and-bitlocker.md) | Windows Security: Defender, Firewall, SmartScreen, and BitLocker | Complete |
-| [privacy settings and app permissions](./chapters/011-privacy-settings-and-app-permissions.md) | privacy settings and app permissions | Planned |
+| [Privacy Settings and App Permissions](./chapters/011-privacy-settings-and-app-permissions.md) | Privacy Settings and App Permissions | Complete |
 | [networking wifi ip dns and troubleshooting](./chapters/012-networking-wifi-ip-dns-and-troubleshooting.md) | networking wifi ip dns and troubleshooting | Planned |
 | [printers bluetooth usb and file sharing](./chapters/013-printers-bluetooth-usb-and-file-sharing.md) | printers bluetooth usb and file sharing | Planned |
 | [backup onedrive and file history](./chapters/014-backup-onedrive-and-file-history.md) | backup onedrive and file history | Planned |
