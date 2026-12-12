@@ -76,7 +76,7 @@ Create a checklist for a firmware update on a laptop.
 - Check support lifecycle and update history when diagnosing problems.
 
 ## References
-- [Microsoft Support: Windows Update](https://support.microsoft.com/windows/windows-update)
-- [Microsoft Support: Update drivers through Device Manager](https://support.microsoft.com/windows/update-drivers-through-device-manager)
+- [Microsoft Support: Windows Update](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-update-faq)
+- [Microsoft Support: Update drivers through Device Manager](https://support.microsoft.com/en-gb/windows/update-drivers-through-device-manager-in-windows-ec62f46c-ff14-c91d-eead-d7126dc1f7b6)
 - [Microsoft Lifecycle: Windows 10 Home and Pro](https://learn.microsoft.com/lifecycle/products/windows-10-home-and-pro)
-- [Microsoft Support: Recovery options in Windows](https://support.microsoft.com/windows/recovery-options-in-windows)
+- [Microsoft Support: Recovery options in Windows](https://support.microsoft.com/en-us/windows/experience/backup-recovery/recovery-options-in-windows)
