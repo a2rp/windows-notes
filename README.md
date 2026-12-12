@@ -2,7 +2,7 @@
 
 A detailed beginner-friendly course for learning Windows desktop use, system administration, security, troubleshooting, and development workflows. The main path focuses on Windows 11 client editions; Windows Server administration is outside this course. UI steps and feature availability can vary by Windows release and edition, so each version-sensitive topic points to current Microsoft documentation.
 
-> **Progress:** 1 of 30 chapters completed. Completed chapters include explanations, practical examples, exercises, challenge solutions, and references.
+> **Progress:** 2 of 30 chapters completed. Completed chapters include explanations, practical examples, exercises, challenge solutions, and references.
 
 ## Who this is for
 
@@ -32,7 +32,7 @@ The course focuses on Windows 11 client editions. Windows 10 material is labeled
 | Chapter | Topic | Status |
 | --- | --- | --- |
 | [Windows Overview, Editions, and Versioning](./chapters/001-windows-overview-editions-and-versioning.md) | Windows Overview, Editions, and Versioning | Complete |
-| [desktop start taskbar and virtual desktops](./chapters/002-desktop-start-taskbar-and-virtual-desktops.md) | desktop start taskbar and virtual desktops | Planned |
+| [Desktop, Start, Taskbar, and Virtual Desktops](./chapters/002-desktop-start-taskbar-and-virtual-desktops.md) | Desktop, Start, Taskbar, and Virtual Desktops | Complete |
 | [settings display sound and accessibility](./chapters/003-settings-display-sound-and-accessibility.md) | settings display sound and accessibility | Planned |
 | [file explorer files folders and search](./chapters/004-file-explorer-files-folders-and-search.md) | file explorer files folders and search | Planned |
 | [drives storage and file systems](./chapters/005-drives-storage-and-file-systems.md) | drives storage and file systems | Planned |
