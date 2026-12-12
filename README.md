@@ -2,7 +2,7 @@
 
 A detailed beginner-friendly course for learning Windows desktop use, system administration, security, troubleshooting, and development workflows. The main path focuses on Windows 11 client editions; Windows Server administration is outside this course. UI steps and feature availability can vary by Windows release and edition, so each version-sensitive topic points to current Microsoft documentation.
 
-> **Progress:** 29 of 30 chapters completed. Completed chapters include explanations, practical examples, exercises, challenge solutions, and references.
+> **Progress:** 30 of 30 chapters completed. Completed chapters include explanations, practical examples, exercises, challenge solutions, and references.
 
 ## Who this is for
 
@@ -60,7 +60,7 @@ The course focuses on Windows 11 client editions. Windows 10 material is labeled
 | [Accessibility Tools and Keyboard Workflows](./chapters/027-accessibility-tools-and-keyboard-workflows.md) | Accessibility Tools and Keyboard Workflows | Complete |
 | [Common Windows Problems and Diagnosis](./chapters/028-common-windows-problems-and-diagnosis.md) | Common Windows Problems and Diagnosis | Complete |
 | [Security, Backup, and Maintenance Checklist](./chapters/029-security-backup-and-maintenance-checklist.md) | Security, Backup, and Maintenance Checklist | Complete |
-| [windows pc setup and maintenance capstone](./chapters/030-windows-pc-setup-and-maintenance-capstone.md) | windows pc setup and maintenance capstone | Planned |
+| [Capstone: Set Up and Maintain a Windows PC](./chapters/030-windows-pc-setup-and-maintenance-capstone.md) | Capstone: Set Up and Maintain a Windows PC | Complete |
 
 ## Core references
 
