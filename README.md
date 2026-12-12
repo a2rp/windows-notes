@@ -1,0 +1,71 @@
+# Windows Notes
+
+A detailed beginner-friendly course for learning Windows desktop use, system administration, security, troubleshooting, and development workflows. The main path focuses on Windows 11 client editions; Windows Server administration is outside this course. UI steps and feature availability can vary by Windows release and edition, so each version-sensitive topic points to current Microsoft documentation.
+
+> **Progress:** 1 of 30 chapters completed. Completed chapters include explanations, practical examples, exercises, challenge solutions, and references.
+
+## Who this is for
+
+These notes are for people who want to use, maintain, secure, and troubleshoot a Windows PC, including learners setting up a development machine. No administrator experience is required. The course explains when a task needs elevated privileges and marks risky operations clearly.
+
+## Scope and version notes
+
+The course focuses on Windows 11 client editions. Windows 10 material is labeled as legacy because Microsoft support ended on October 14, 2025; check Microsoft lifecycle information for any edition-specific exceptions. Windows Server, domain-controller deployment, enterprise imaging, and organization-wide endpoint management are separate subjects. Settings layouts and feature availability depend on release, edition, device hardware, region, and administrator policy.
+
+## What you will learn
+
+- Navigate Windows, manage files, storage, apps, accounts, devices, and settings.
+- Understand permissions, updates, networking, Windows Security, backup, and recovery.
+- Use Task Manager, Event Viewer, Terminal, Command Prompt, and PowerShell.
+- Set up WSL and a developer workflow, automate routine tasks safely, and diagnose common problems.
+
+## How to study safely
+
+1. Follow chapters in order and try examples in a standard user account first.
+2. Read a command before running it; examples that change system settings are labeled and should be tried only when you understand the effect.
+3. Back up important files before disk, recovery, registry, or reinstall exercises. Never share a BitLocker recovery key or account password.
+4. Use a disposable test folder or virtual machine for scripts and administrative experiments.
+5. Check Settings and Microsoft documentation on your own Windows version because menus and capabilities change.
+
+## Course contents
+
+| Chapter | Topic | Status |
+| --- | --- | --- |
+| [Windows Overview, Editions, and Versioning](./chapters/001-windows-overview-editions-and-versioning.md) | Windows Overview, Editions, and Versioning | Complete |
+| [desktop start taskbar and virtual desktops](./chapters/002-desktop-start-taskbar-and-virtual-desktops.md) | desktop start taskbar and virtual desktops | Planned |
+| [settings display sound and accessibility](./chapters/003-settings-display-sound-and-accessibility.md) | settings display sound and accessibility | Planned |
+| [file explorer files folders and search](./chapters/004-file-explorer-files-folders-and-search.md) | file explorer files folders and search | Planned |
+| [drives storage and file systems](./chapters/005-drives-storage-and-file-systems.md) | drives storage and file systems | Planned |
+| [installing and managing applications](./chapters/006-installing-and-managing-applications.md) | installing and managing applications | Planned |
+| [user accounts and profiles](./chapters/007-user-accounts-and-profiles.md) | user accounts and profiles | Planned |
+| [permissions administrator and uac](./chapters/008-permissions-administrator-and-uac.md) | permissions administrator and uac | Planned |
+| [windows update drivers and device manager](./chapters/009-windows-update-drivers-and-device-manager.md) | windows update drivers and device manager | Planned |
+| [windows security defender firewall and bitlocker](./chapters/010-windows-security-defender-firewall-and-bitlocker.md) | windows security defender firewall and bitlocker | Planned |
+| [privacy settings and app permissions](./chapters/011-privacy-settings-and-app-permissions.md) | privacy settings and app permissions | Planned |
+| [networking wifi ip dns and troubleshooting](./chapters/012-networking-wifi-ip-dns-and-troubleshooting.md) | networking wifi ip dns and troubleshooting | Planned |
+| [printers bluetooth usb and file sharing](./chapters/013-printers-bluetooth-usb-and-file-sharing.md) | printers bluetooth usb and file sharing | Planned |
+| [backup onedrive and file history](./chapters/014-backup-onedrive-and-file-history.md) | backup onedrive and file history | Planned |
+| [recovery safe mode reset and reinstall](./chapters/015-recovery-safe-mode-reset-and-reinstall.md) | recovery safe mode reset and reinstall | Planned |
+| [task manager startup and performance](./chapters/016-task-manager-startup-and-performance.md) | task manager startup and performance | Planned |
+| [event viewer reliability monitor and diagnostics](./chapters/017-event-viewer-reliability-monitor-and-diagnostics.md) | event viewer reliability monitor and diagnostics | Planned |
+| [windows terminal command prompt and powershell](./chapters/018-windows-terminal-command-prompt-and-powershell.md) | windows terminal command prompt and powershell | Planned |
+| [powershell basics and pipelines](./chapters/019-powershell-basics-and-pipelines.md) | powershell basics and pipelines | Planned |
+| [scripting automation and scheduled tasks](./chapters/020-scripting-automation-and-scheduled-tasks.md) | scripting automation and scheduled tasks | Planned |
+| [registry and system configuration safely](./chapters/021-registry-and-system-configuration-safely.md) | registry and system configuration safely | Planned |
+| [services users groups and administration](./chapters/022-services-users-groups-and-administration.md) | services users groups and administration | Planned |
+| [wsl linux environment and files](./chapters/023-wsl-linux-environment-and-files.md) | wsl linux environment and files | Planned |
+| [virtualization hyper v and sandbox](./chapters/024-virtualization-hyper-v-and-sandbox.md) | virtualization hyper v and sandbox | Planned |
+| [developer environment git vscode and path](./chapters/025-developer-environment-git-vscode-and-path.md) | developer environment git vscode and path | Planned |
+| [remote access quick assist and remote desktop](./chapters/026-remote-access-quick-assist-and-remote-desktop.md) | remote access quick assist and remote desktop | Planned |
+| [accessibility tools and keyboard workflows](./chapters/027-accessibility-tools-and-keyboard-workflows.md) | accessibility tools and keyboard workflows | Planned |
+| [common windows problems and diagnosis](./chapters/028-common-windows-problems-and-diagnosis.md) | common windows problems and diagnosis | Planned |
+| [security backup and maintenance checklist](./chapters/029-security-backup-and-maintenance-checklist.md) | security backup and maintenance checklist | Planned |
+| [windows pc setup and maintenance capstone](./chapters/030-windows-pc-setup-and-maintenance-capstone.md) | windows pc setup and maintenance capstone | Planned |
+
+## Core references
+
+- [Microsoft Support: Windows help](https://support.microsoft.com/windows)
+- [Microsoft Learn: Windows client documentation](https://learn.microsoft.com/windows/)
+- [Microsoft Learn: PowerShell documentation](https://learn.microsoft.com/powershell/)
+- [Microsoft Learn: Windows Subsystem for Linux](https://learn.microsoft.com/windows/wsl/)
+- [Microsoft Lifecycle: Windows 10](https://learn.microsoft.com/lifecycle/products/windows-10-home-and-pro)
