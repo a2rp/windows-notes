@@ -2,7 +2,7 @@
 
 A detailed beginner-friendly course for learning Windows desktop use, system administration, security, troubleshooting, and development workflows. The main path focuses on Windows 11 client editions; Windows Server administration is outside this course. UI steps and feature availability can vary by Windows release and edition, so each version-sensitive topic points to current Microsoft documentation.
 
-> **Progress:** 3 of 30 chapters completed. Completed chapters include explanations, practical examples, exercises, challenge solutions, and references.
+> **Progress:** 4 of 30 chapters completed. Completed chapters include explanations, practical examples, exercises, challenge solutions, and references.
 
 ## Who this is for
 
@@ -34,7 +34,7 @@ The course focuses on Windows 11 client editions. Windows 10 material is labeled
 | [Windows Overview, Editions, and Versioning](./chapters/001-windows-overview-editions-and-versioning.md) | Windows Overview, Editions, and Versioning | Complete |
 | [Desktop, Start, Taskbar, and Virtual Desktops](./chapters/002-desktop-start-taskbar-and-virtual-desktops.md) | Desktop, Start, Taskbar, and Virtual Desktops | Complete |
 | [Settings, Display, Sound, and Accessibility](./chapters/003-settings-display-sound-and-accessibility.md) | Settings, Display, Sound, and Accessibility | Complete |
-| [file explorer files folders and search](./chapters/004-file-explorer-files-folders-and-search.md) | file explorer files folders and search | Planned |
+| [File Explorer, Files, Folders, Paths, and Search](./chapters/004-file-explorer-files-folders-and-search.md) | File Explorer, Files, Folders, Paths, and Search | Complete |
 | [drives storage and file systems](./chapters/005-drives-storage-and-file-systems.md) | drives storage and file systems | Planned |
 | [installing and managing applications](./chapters/006-installing-and-managing-applications.md) | installing and managing applications | Planned |
 | [user accounts and profiles](./chapters/007-user-accounts-and-profiles.md) | user accounts and profiles | Planned |
