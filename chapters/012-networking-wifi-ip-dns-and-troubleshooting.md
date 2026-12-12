@@ -41,7 +41,7 @@ A failed ping alone does not prove the internet is down: some networks block pin
 3. Test another website or another device.
 4. Restart the app, then disconnect and reconnect to the network.
 5. Restart a router only if you control it and other users are ready for a brief interruption.
-6. Use Windows’ network troubleshooter and record its exact message.
+6. Use Windowsâ€™ network troubleshooter and record its exact message.
 7. On a managed network, contact IT before changing IP, proxy, VPN, or DNS settings.
 
 Avoid network-reset instructions as a first step. A reset can remove saved networks, VPN settings, or custom configuration.
@@ -63,7 +63,7 @@ A VPN creates an encrypted connection to another network; organizations commonly
 1. Run ipconfig /all locally and identify the active adapter, gateway, and DNS servers. Keep the output private.
 2. Compare Resolve-DnsName example.com with opening the site in a browser.
 
-**Sample answers:** 1. “Wi-Fi is active, a gateway is present, and DNS servers are listed.” Values vary. 2. If DNS works but browsing does not, investigate the browser, proxy, firewall, or website rather than assuming DNS is broken.
+**Sample answers:** 1. â€œWi-Fi is active, a gateway is present, and DNS servers are listed.â€ Values vary. 2. If DNS works but browsing does not, investigate the browser, proxy, firewall, or website rather than assuming DNS is broken.
 
 ## Key takeaways
 
@@ -74,6 +74,6 @@ A VPN creates an encrypted connection to another network; organizations commonly
 
 ## References
 
-- [Fix Wi-Fi connection issues in Windows](https://support.microsoft.com/windows/fix-wi-fi-connection-issues-in-windows-9424a1f7-6a3c-65a2-4d78-7f07eee84d2c)
+- [Fix Wi-Fi connection issues in Windows](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows)
 - [Windows command reference](https://learn.microsoft.com/windows-server/administration/windows-commands/windows-commands)
 - [Resolve-DnsName PowerShell reference](https://learn.microsoft.com/powershell/module/dnsclient/resolve-dnsname)
