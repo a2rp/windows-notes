@@ -91,5 +91,5 @@ Use winget search and winget show for a known utility. Stop before installation 
 
 ## References
 - [Microsoft Learn: Use the winget tool](https://learn.microsoft.com/windows/package-manager/winget/)
-- [Microsoft Support: Add or remove apps](https://support.microsoft.com/en-us/windows/apps/repair-apps-and-programs-in-windows)
+- [Microsoft Support: Add or remove apps](https://support.microsoft.com/en-us/windows/apps/uninstall-or-remove-apps-and-programs-in-windows)
 - [Microsoft Store Support](https://support.microsoft.com/en-gb/accounts-billing/fix-problems-with-apps-from-microsoft-store)
