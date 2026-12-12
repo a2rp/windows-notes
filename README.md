@@ -2,7 +2,7 @@
 
 A detailed beginner-friendly course for learning Windows desktop use, system administration, security, troubleshooting, and development workflows. The main path focuses on Windows 11 client editions; Windows Server administration is outside this course. UI steps and feature availability can vary by Windows release and edition, so each version-sensitive topic points to current Microsoft documentation.
 
-> **Progress:** 8 of 30 chapters completed. Completed chapters include explanations, practical examples, exercises, challenge solutions, and references.
+> **Progress:** 9 of 30 chapters completed. Completed chapters include explanations, practical examples, exercises, challenge solutions, and references.
 
 ## Who this is for
 
@@ -39,7 +39,7 @@ The course focuses on Windows 11 client editions. Windows 10 material is labeled
 | [Installing and Managing Applications](./chapters/006-installing-and-managing-applications.md) | Installing and Managing Applications | Complete |
 | [User Accounts and Profiles](./chapters/007-user-accounts-and-profiles.md) | User Accounts and Profiles | Complete |
 | [Permissions, Administrator Accounts, and UAC](./chapters/008-permissions-administrator-and-uac.md) | Permissions, Administrator Accounts, and UAC | Complete |
-| [windows update drivers and device manager](./chapters/009-windows-update-drivers-and-device-manager.md) | windows update drivers and device manager | Planned |
+| [Windows Update, Drivers, and Device Manager](./chapters/009-windows-update-drivers-and-device-manager.md) | Windows Update, Drivers, and Device Manager | Complete |
 | [windows security defender firewall and bitlocker](./chapters/010-windows-security-defender-firewall-and-bitlocker.md) | windows security defender firewall and bitlocker | Planned |
 | [privacy settings and app permissions](./chapters/011-privacy-settings-and-app-permissions.md) | privacy settings and app permissions | Planned |
 | [networking wifi ip dns and troubleshooting](./chapters/012-networking-wifi-ip-dns-and-troubleshooting.md) | networking wifi ip dns and troubleshooting | Planned |
