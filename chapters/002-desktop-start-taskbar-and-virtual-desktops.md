@@ -92,6 +92,6 @@ For five minutes, open Settings, File Explorer, switch windows, show the desktop
 - Lock your session when you leave the computer.
 
 ## References
-- [Microsoft Support: Keyboard shortcuts in Windows](https://support.microsoft.com/windows/keyboard-shortcuts-in-windows)
-- [Microsoft Support: Snap your windows](https://support.microsoft.com/windows/snap-your-windows)
-- [Microsoft Support: Multiple desktops in Windows](https://support.microsoft.com/windows/multiple-desktops-in-windows)
+- [Microsoft Support: Keyboard shortcuts in Windows](https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows)
+- [Microsoft Support: Snap your windows](https://support.microsoft.com/en-gb/windows/experience/snap-your-windows)
+- [Microsoft Support: Multiple desktops in Windows](https://support.microsoft.com/en-us/windows/experience/how-to-multitask-in-windows)
