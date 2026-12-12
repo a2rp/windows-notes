@@ -80,6 +80,6 @@ Write down which sign-in methods and recovery channels are configured, without w
 - Keep credentials and recovery information private.
 
 ## References
-- [Microsoft Support: Manage user accounts in Windows](https://support.microsoft.com/windows/manage-user-accounts-in-windows)
-- [Microsoft Support: Windows Hello](https://support.microsoft.com/windows/windows-hello)
+- [Microsoft Support: Manage user accounts in Windows](https://support.microsoft.com/en-us/windows/security/identity-signin/manage-user-accounts-in-windows)
+- [Microsoft Support: Windows Hello](https://support.microsoft.com/en-gb/windows/security/configure-windows-hello)
 - [Microsoft Learn: Environment variables](https://learn.microsoft.com/windows/deployment/usmt/usmt-recognized-environment-variables)
