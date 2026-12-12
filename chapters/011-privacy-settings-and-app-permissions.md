@@ -12,7 +12,7 @@ Windows controls cover diagnostics, location, camera, microphone, contacts, cale
 
 For each capability, ask: Which app needs it? For what task? Is access needed all the time or only when using the app? Can the app work without it?
 
-Example: a video-call app needs camera and microphone during a call; a calculator usually does not. Turn off access for apps without a clear need, while retaining access for apps you trust and use. Some classic desktop apps may be governed by a broad “allow desktop apps” control rather than an individual switch. Also review each app’s own settings and privacy notice.
+Example: a video-call app needs camera and microphone during a call; a calculator usually does not. Turn off access for apps without a clear need, while retaining access for apps you trust and use. Some classic desktop apps may be governed by a broad â€œallow desktop appsâ€ control rather than an individual switch. Also review each appâ€™s own settings and privacy notice.
 
 ## Location, diagnostics, and accounts
 
@@ -43,7 +43,7 @@ Changing one item at a time makes cause and effect clear.
 1. Review camera and microphone permissions and note one app that needs each.
 2. Revoke an unnecessary permission from an app you no longer use; test it if you still need it.
 
-**Sample answers:** 1. “Camera: video-call app. Microphone: voice recorder.” Adapt to your apps. 2. “I removed microphone access from an old game and confirmed my meeting app still works.”
+**Sample answers:** 1. â€œCamera: video-call app. Microphone: voice recorder.â€ Adapt to your apps. 2. â€œI removed microphone access from an old game and confirmed my meeting app still works.â€
 
 ## Key takeaways
 
@@ -54,6 +54,6 @@ Changing one item at a time makes cause and effect clear.
 
 ## References
 
-- [Privacy in Windows](https://support.microsoft.com/windows/windows-privacy-settings-3f5f6d3b-1f3f-4c5a-9b5a-9b69c6f8d6a4)
+- [Privacy in Windows](https://support.microsoft.com/en-us/windows/privacy/windows-privacy-settings-that-apps-use)
 - [Microsoft privacy dashboard](https://account.microsoft.com/privacy)
 - [Privacy and app permissions in Windows](https://support.microsoft.com/windows/manage-app-permissions-for-your-camera-microphone-and-more-in-windows)
