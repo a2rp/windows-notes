@@ -6,7 +6,7 @@ Understand Windows services and accounts, inspect service status safely, and rec
 
 ## Services
 
-A Windows service is a background component that can start automatically or when requested. Examples include networking, printing, and update components. Open Start and search for Services to view the management console. You can inspect a service’s name, status, startup type, and description.
+A Windows service is a background component that can start automatically or when requested. Examples include networking, printing, and update components. Open Start and search for Services to view the management console. You can inspect a serviceâ€™s name, status, startup type, and description.
 
 PowerShell can list services without changing them:
 
@@ -15,7 +15,7 @@ Get-Service
 Get-Service | Where-Object Status -eq "Running"
 ~~~
 
-Do not stop or disable an unfamiliar service to “speed up” Windows. A service can be required by hardware, security software, or another app. If a known app has a service problem, use the vendor’s support steps.
+Do not stop or disable an unfamiliar service to â€œspeed upâ€ Windows. A service can be required by hardware, security software, or another app. If a known app has a service problem, use the vendorâ€™s support steps.
 
 ## Accounts and groups
 
@@ -40,7 +40,7 @@ UAC asks for confirmation when an app requests elevated permissions. Read the pu
 1. Run Get-Service and find one running service. Read its display name; do not stop it.
 2. Find the account type shown for your sign-in and record whether it is standard or administrator. Do not change it.
 
-**Sample answers:** 1. “A running service appears with Status Running; I left it unchanged.” 2. “Settings indicates my account type.” Exact wording depends on edition and organization.
+**Sample answers:** 1. â€œA running service appears with Status Running; I left it unchanged.â€ 2. â€œSettings indicates my account type.â€ Exact wording depends on edition and organization.
 
 ## Key takeaways
 
@@ -52,5 +52,5 @@ UAC asks for confirmation when an app requests elevated permissions. Read the pu
 ## References
 
 - [Get-Service PowerShell reference](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-service)
-- [User Account Control settings](https://support.microsoft.com/en-us/windows/change-user-account-control-settings-in-windows)
-- [Manage user accounts in Windows](https://support.microsoft.com/en-us/windows/manage-user-accounts-in-windows)
+- [User Account Control settings](https://support.microsoft.com/en-us/windows/security/user-account-control-settings)
+- [Manage user accounts in Windows](https://support.microsoft.com/en-us/windows/security/identity-signin/manage-user-accounts-in-windows)
